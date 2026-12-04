@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101419">
+  <title>AE3 / AE5 仪表固件</title>
+  <script>
+    document.documentElement.dataset.model = new URLSearchParams(location.search).get('model')?.toLowerCase() === 'ae5' ? 'ae5' : 'ae3';
+  </script>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, "Noto Sans SC", system-ui, sans-serif; background: #101419; color: #eef3f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 28px 16px 48px; }
+    main { width: min(100%, 760px); margin: 0 auto; }
+    h1 { margin: 0; font-size: clamp(24px, 6vw, 34px); letter-spacing: -.03em; }
+    .intro { margin: 8px 0 24px; color: #a9b5bd; font-size: 14px; line-height: 1.6; }
+    nav { display: flex; gap: 10px; margin-bottom: 18px; }
+    nav a { padding: 10px 16px; border: 1px solid #35414a; border-radius: 10px; color: #c1cbd1; text-decoration: none; }
+    nav a[aria-current="page"] { border-color: #6ce0bd; background: #18352f; color: #8ff2d4; }
+    section { display: none; }
+    html[data-model="ae3"] #ae3, html[data-model="ae5"] #ae5 { display: block; }
+    .card { padding: 18px; border: 1px solid #303b44; border-radius: 16px; background: #171e24; }
+    .card h2 { margin: 0 0 14px; font-size: 18px; }
+    .package { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 14px; align-items: center; padding: 14px 0; border-top: 1px solid #2a343c; }
+    .version { font-size: 16px; font-weight: 650; }
+    .filename, .size { color: #9eabb4; font-size: 12px; overflow-wrap: anywhere; }
+    .size { grid-column: 1; }
+    .download { grid-column: 2; grid-row: 1 / span 3; padding: 10px 14px; border-radius: 9px; background: #6ce0bd; color: #10211d; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .notice { margin-top: 18px; color: #a9b5bd; font-size: 12px; line-height: 1.7; }
+    .release { display: inline-block; margin-top: 12px; color: #8ff2d4; }
+    @media (max-width: 420px) { .card { padding: 14px; } .package { gap: 7px 10px; } .download { padding: 9px 11px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>仪表固件</h1>
+    <p class="intro">选择车型后查看对应版本。下载文件托管在 GitHub Release。</p>
+    <nav aria-label="选择车型">
+      <a href="?model=ae3" data-model-link="ae3">AE3 系列</a>
+      <a href="?model=ae5" data-model-link="ae5">AE5 系列</a>
+    </nav>
+    <section id="ae3" aria-labelledby="ae3-title">
+      <div class="card">
+        <h2 id="ae3-title">AE3、AE3 Pro、AE3i</h2>
+        <article class="package">
+          <div class="version">SW.1.03.91</div>
+          <div class="filename">AE3_SW.1.03.91_DASH.zip</div>
+          <div class="size">101.8 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/AE3_SW.1.03.91_DASH.zip" target="_blank" rel="noopener">下载</a>
+        </article>
+      </div>
+    </section>
+    <section id="ae5" aria-labelledby="ae5-title">
+      <div class="card">
+        <h2 id="ae5-title">AE5、AE5i、AE5 Pro</h2>
+        <article class="package">
+          <div class="version">WS.2.02</div>
+          <div class="filename">GEMINI_PACK_WS.2.02.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.02.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.04</div>
+          <div class="filename">GEMINI_PACK_WS.2.04.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.04.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.05</div>
+          <div class="filename">GEMINI_PACK_WS.2.05.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.05.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.06</div>
+          <div class="filename">GEMINI_PACK_WS.2.06.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.06.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.07</div>
+          <div class="filename">GEMINI_PACK_WS.2.07.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.07.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.08</div>
+          <div class="filename">GEMINI_PACK_WS.2.08.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.08.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.09</div>
+          <div class="filename">GEMINI_PACK_WS.2.09.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.09.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.10</div>
+          <div class="filename">GEMINI_PACK_WS.2.10.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.10.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">WS.2.11</div>
+          <div class="filename">GEMINI_PACK_WS.2.11.BIN</div>
+          <div class="size">122.2 MiB</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261204/GEMINI_PACK_WS.2.11.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+      </div>
+    </section>
+    <p class="notice">固件为第三方提取或整理，非官方发布，尚未实车刷写验证。AE5 固件报告中的厂商 U-Boot 内部算法未验证。</p>
+    <a class="release" href="https://github.com/wintsa123/zeeho-3d-models/releases/tag/instrument-firmware-20261204" target="_blank" rel="noopener">查看 Release 说明与完整校验信息</a>
+  </main>
+  <script>
+    const model = document.documentElement.dataset.model;
+    document.querySelector(`[data-model-link="${model}"]`)?.setAttribute('aria-current', 'page');
+  </script>
+</body>
+</html>
