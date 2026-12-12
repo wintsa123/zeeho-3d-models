@@ -55,15 +55,21 @@
       <div class="card">
         <h2 id="ae5-title">AE5、AE5i、AE5 Pro</h2>
         <article class="package">
-          <div class="version">WS.2.36 双档解速／限速切换</div>
-          <div class="filename">GEMINI_PACK_WS.2.36.BIN</div>
+          <div class="version">WS.2.37 原厂互联与电池续航补丁</div>
+          <div class="filename">GEMINI_PACK_WS.2.37.BIN</div>
           <div class="size">122.2 MiB · QEMU 已验证，实车未验证</div>
-          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261211/GEMINI_PACK_WS.2.36.BIN" target="_blank" rel="noopener">下载</a>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261212/GEMINI_PACK_WS.2.37.BIN" target="_blank" rel="noopener">下载</a>
+        </article>
+        <article class="package">
+          <div class="version">原厂 SW.1.01.15</div>
+          <div class="filename">GEMINI_PACK_SW.1.01.15.BIN</div>
+          <div class="size">122.2 MiB · 原始基线包</div>
+          <a class="download" href="https://github.com/wintsa123/zeeho-3d-models/releases/download/instrument-firmware-20261212/GEMINI_PACK_SW.1.01.15.BIN" target="_blank" rel="noopener">下载</a>
         </article>
       </div>
     </section>
-    <p class="notice">WS.2.36 直接基于原厂 SW.1.01.15 构建。电自和电轻摩两档均可切换解速／限速表显，解速时最高显示 299 km/h。无既存自定义键配置时，默认单击切换信息组、双击切换解速／限速表显、长按发送原厂「解锁座垫」功能号；实际执行由 MCU 和车辆物理按键条件决定。设置中加入原厂 Wi-Fi 页面及 OTA Update 入口。已通过固件结构、指令级回归和 QEMU 设置菜单验证，尚未完成实车验收。</p>
-    <a class="release" href="https://github.com/wintsa123/zeeho-3d-models/releases/tag/instrument-firmware-20261211" target="_blank" rel="noopener">查看 Release 说明与校验信息</a>
+    <p class="notice">WS.2.37 直接基于原厂 SW.1.01.15 构建，保留原厂车机互联，并包含 GD32 自定义电池容量、普通／精准续航、25／50 km/h 双档速度显示与车机速度卡设置。无既存自定义键配置时，默认单击切换信息组、双击切换解速／限速表显、长按发送原厂解锁座垫功能号；设置中保留原厂 Wi-Fi 与 OTA Update 入口。已通过固件结构、指令仿真和 QEMU 设置／电池回归，尚未完成实车验收；关机后电机仍转的问题也尚未实车确认修复。下载原厂包可恢复 SW.1.01.15 基线。</p>
+    <a class="release" href="https://github.com/wintsa123/zeeho-3d-models/releases/tag/instrument-firmware-20261212" target="_blank" rel="noopener">查看 Release 说明与 SHA-256 校验信息</a>
   </main>
   <script>
     const model = document.documentElement.dataset.model;
